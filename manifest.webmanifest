@@ -1,0 +1,19 @@
+{
+  "name": "AURELIA: Chroniken einer Stadt",
+  "short_name": "AURELIA",
+  "description": "Stilisiertes 3D-Städtebau- und Wirtschaftssimulations-Spiel im Querformat.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#181512",
+  "theme_color": "#181512",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

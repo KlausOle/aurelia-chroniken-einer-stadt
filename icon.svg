@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="96" fill="#181512"/>
+  <rect x="24" y="24" width="464" height="464" rx="76" fill="none" stroke="#d4af6e" stroke-width="14"/>
+  <rect x="44" y="44" width="424" height="424" rx="60" fill="none" stroke="#d4af6e" stroke-opacity="0.35" stroke-width="4"/>
+  <!-- Stylized Aurelia A + Village Roof Silhouette -->
+  <path d="M256 98L128 386h54l32-76h84l32 76h54L256 98zm-24 166l24-58 24 58h-48z" fill="#e8c682"/>
+  <rect x="116" y="394" width="280" height="14" rx="7" fill="#c78730"/>
+  <circle cx="256" cy="144" r="10" fill="#f7e3b5"/>
+</svg>
